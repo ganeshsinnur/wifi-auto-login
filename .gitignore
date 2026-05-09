@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+env/
+
+.gitignore
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets/Local settings
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
